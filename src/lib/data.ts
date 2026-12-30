@@ -226,7 +226,7 @@ export const GALLERY_IMAGES = {
     { url: "/images/gallery/guardianage/storm-prep.jpg", title: "Storm Prep" },
     { url: "/images/gallery/guardianage/battery-monitor.jpg", title: "Battery checks", alt: "Battery monitor showing voltage, charge level and temperature" },
     { url: "/images/gallery/guardianage/canvas-wear.jpg", title: "Canvas wear", alt: "Torn canvas cover beside a stainless steel boat rail" },
-    { url: "/images/gallery/guardianage/underwater-hull-check.jpg", title: "Underwater checks", alt: "Diver inspecting the underside of a boat near the keel and propeller" },
+    { url: "/images/gallery/guardianage/no-uninvited-guests.jpg", title: "No uninvited guests", alt: "Ducks resting on a yacht's swim platform" },
   ],
   projects: [
     { url: "/images/gallery/projects/refit-work.jpg", title: "Refit Work" },
