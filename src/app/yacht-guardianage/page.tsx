@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/sections/Hero";
 import { SectionHeading } from "@/components/sections/SectionHeading";
+import { GalleryGrid } from "@/components/sections/GalleryGrid";
 import { ServiceCard } from "@/components/sections/ServiceCard";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { CTASection } from "@/components/sections/CTASection";
-import { GUARDIANAGE_SERVICES } from "@/lib/data";
+import { GUARDIANAGE_SERVICES, GALLERY_IMAGES } from "@/lib/data";
 import { generateSEO, serviceSchema } from "@/lib/seo";
 import { IMAGES } from "@/lib/constants";
 
@@ -71,6 +72,24 @@ export default function GuardianagePage() {
             {GUARDIANAGE_SERVICES.map((service) => (
               <ServiceCard key={service.title} {...service} />
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="pb-20">
+        <div className="mx-auto max-w-7xl px-4 lg:px-8">
+          <SectionHeading title="A Closer Look at Yacht Care" subtitle="Details we look at when caring for your vessel" />
+          <div className="mt-12">
+            <GalleryGrid
+              images={GALLERY_IMAGES.guardianage.filter((image) =>
+                [
+                  "/images/gallery/guardianage/battery-monitor.jpg",
+                  "/images/gallery/guardianage/canvas-wear.jpg",
+                  "/images/gallery/guardianage/underwater-hull-check.jpg",
+                ].includes(image.url)
+              )}
+              columns={3}
+            />
           </div>
         </div>
       </section>

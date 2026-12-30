@@ -43,7 +43,7 @@ export default function HomePage() {
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-xl">
               <Image
                 src={IMAGES.marina}
-                alt="Whangarei Marina with yachts berthed"
+                alt="Yachts reflected in calm water at a marina on a sunny day"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -75,7 +75,7 @@ export default function HomePage() {
             />
             <ServiceCard
               title="Totara Apartment"
-              description="Luxury accommodation ideal for yacht owners during refits, visiting family, or time off the boat — steps from the marina."
+              description="Luxury accommodation near Barge Park in Maunu, Whangārei, ideal for yacht owners during refits, visiting family, or time off the boat. A short drive from Whangarei Marina and the Town Basin."
               icon="Home"
               href="/accommodation"
             />
@@ -108,7 +108,7 @@ export default function HomePage() {
       <section className="relative h-[400px]">
         <Image
           src={IMAGES.coastal}
-          alt="Northland coastal scenery"
+          alt="Yachts on the water beneath a flowering pōhutukawa, with forested hills behind"
           fill
           loading="lazy"
           className="object-cover"

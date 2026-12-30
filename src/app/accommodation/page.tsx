@@ -8,13 +8,13 @@ import { AvailabilityCalendar } from "@/components/sections/AvailabilityCalendar
 import { CTASection } from "@/components/sections/CTASection";
 import { ACCOMMODATION_AMENITIES, GALLERY_IMAGES } from "@/lib/data";
 import { generateSEO } from "@/lib/seo";
-import { IMAGES, SITE } from "@/lib/constants";
+import { IMAGES } from "@/lib/constants";
 import { Check, MapPin } from "lucide-react";
 
 export const metadata: Metadata = generateSEO({
   title: "Totara Apartment — Accommodation Whangarei",
   description:
-    "Luxury marina-side accommodation at Totara Apartment, Whangarei. Ideal for yacht owners during refits, visiting family, and time off the boat.",
+    "Luxury accommodation at Totara Apartment, near Barge Park in Maunu, Whangārei. A short drive from Whangarei Marina and the Town Basin. Ideal for yacht owners during refits, visiting family, and time off the boat.",
   path: "/accommodation",
   image: IMAGES.accommodation,
 });
@@ -22,13 +22,13 @@ export const metadata: Metadata = generateSEO({
 export default function AccommodationPage() {
   const mapEmbed =
     process.env.NEXT_PUBLIC_GOOGLE_MAPS_EMBED ||
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3188.5!2d174.323!3d-35.725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzXCsDQzJzMwLjAiUyAxNzTCsDE5JzIyLjgiRQ!5e0!3m2!1sen!2snz!4v1234567890";
+    "https://www.google.com/maps?q=Maunu,+Whang%C4%81rei,+New+Zealand&z=14&output=embed";
 
   return (
     <>
       <Hero
         title="Totara Apartment"
-        subtitle="Luxury accommodation steps from Whangarei Marina"
+        subtitle="Luxury accommodation near Barge Park in Maunu, Whangārei, a short drive from Whangarei Marina and the Town Basin"
         compact
       />
 
@@ -38,7 +38,7 @@ export default function AccommodationPage() {
             <div>
               <SectionHeading
                 title="Your Home Away from the Boat"
-                subtitle="Premium comfort close to the town centre. Perfect for yacht owners while your vessel is on the hard, visiting family and friends, 
+                subtitle="Premium comfort near Barge Park in Maunu, Whangārei. Perfect for yacht owners while your vessel is on the hard, visiting family and friends, 
 				or simply enjoying time off the boat while exploring Northland."
                 centered={false}
               />
@@ -131,7 +131,7 @@ export default function AccommodationPage() {
 
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
-          <SectionHeading title="Location" subtitle="In the heart of Whangarei's Town Basin" />
+          <SectionHeading title="Location" subtitle="Near Barge Park in Maunu, Whangārei, a short drive from Whangarei Marina and the Town Basin" />
           <div className="mt-8 overflow-hidden rounded-2xl shadow-lg">
             <iframe
               src={mapEmbed}
@@ -146,14 +146,14 @@ export default function AccommodationPage() {
           </div>
           <div className="mt-6 flex items-center justify-center gap-2 text-gray-600">
             <MapPin className="h-5 w-5 text-ocean" />
-            {SITE.address}
+            Near Barge Park, Maunu, Whangārei, New Zealand
           </div>
         </div>
       </section>
 
       <CTASection
         title="Book Your Stay"
-        subtitle="Comfortable accommodation just steps from your vessel"
+        subtitle="Comfortable accommodation near Barge Park in Maunu, Whangārei, a short drive from Whangarei Marina and the Town Basin"
       />
     </>
   );

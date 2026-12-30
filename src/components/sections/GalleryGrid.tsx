@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 interface GalleryImage {
   url: string;
   title: string;
+  alt?: string;
 }
 
 interface GalleryGridProps {
@@ -44,7 +45,7 @@ export function GalleryGrid({ images, columns = 3 }: GalleryGridProps) {
           >
             <Image
               src={image.url}
-              alt={image.title}
+              alt={image.alt || image.title}
               fill
               loading="lazy"
               className="object-cover transition-transform duration-500 group-hover:scale-105"

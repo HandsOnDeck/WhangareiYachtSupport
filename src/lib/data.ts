@@ -4,7 +4,7 @@ export const TESTIMONIALS = [
     country: "Germany",
     rating: 5,
     content:
-      "Very recommendable - our boat is on a jetty in Whangarei for the NZ winter and WYS has been looking after her for the last few months.   Helen checks on everything aboard, gets active when necessary and keeps us informed.   We are also happy with her proactive attitude when high winds or heavy rain are expected.   Her monthly reports are to the point and communication is as east and prompt as you could wish. We would never have left our boat alone for so long if we didn't know it was in good and reliable hands.   It surely is!",
+      "Very recommendable - our boat is on a jetty in Whangarei for the NZ winter and WYS has been looking after her for the last few months.   Helen checks on everything aboard, gets active when necessary and keeps us informed.   We are also happy with her proactive attitude when high winds or heavy rain are expected.   Her monthly reports are to the point and communication is as easy and prompt as you could wish. We would never have left our boat alone for so long if we didn't know it was in good and reliable hands.   It surely is!",
   },
   {
     yachtName: "SV Ohana",
@@ -19,6 +19,54 @@ export const TESTIMONIALS = [
     rating: 5,
     content:
       "WYS were instrumental in helping us following our dismasting en-route to NZ from Tonga. We would highly recommend WYS for all your shoreside needs, boat guardianage and project management requirements",
+  },
+  {
+    name: "Google review",
+    yachtName: "",
+    country: "",
+    rating: 5,
+    content:
+      "Helen was the foundation of our successful maintenance stop in Whangarei. Encyclopedic local knowledge and above and beyond helpful and reliable. Engage with confidence!!",
+  },
+  {
+    name: "Google review",
+    yachtName: "",
+    country: "",
+    rating: 5,
+    content:
+      "Helen from Whangarei Yacht support(WYS) has been invaluable this season while we carried out upgrades and repairs to our Oyster 56. She had sourced specialist tradesmen prior to our arrival ensuring they were booked in for our time frame. This helped things flow effortlessly with the right people visiting the boat and completing the work in the right order. She always has a smile on her face and nothing is too much trouble. We would highly recommend her services.",
+  },
+  {
+    name: "Google review",
+    yachtName: "",
+    country: "",
+    rating: 5,
+    content:
+      "When we urgently needed rigging parts in Vanuatu, WYS stepped in to facilitate fast shipping from New Zealand. Very happy to recommend.",
+  },
+  {
+    name: "Google review",
+    yachtName: "",
+    country: "",
+    rating: 5,
+    content:
+      "Helen was incredibly helpful when we left our boat in Whangarei during our off-season. She has a wealth of local knowledge and endless connections and assisted with guardianage and storage of boat parts.",
+  },
+  {
+    name: "Google review",
+    yachtName: "",
+    country: "",
+    rating: 5,
+    content:
+      "Knowledgeable, competent, enthusiastic. So reassuring to find that in someone you can trust.",
+  },
+  {
+    name: "Yacht owner, Whangārei",
+    yachtName: "",
+    country: "",
+    rating: 0,
+    content:
+      "We are lucky to have you",
   },
 ];
 
@@ -165,7 +213,7 @@ export const ACCOMMODATION_AMENITIES = [
   "Laundry facilities",
   "Secure parking",
   "Quiet location",
-  "Town Basin restaurants & cafes",
+  "A short drive to the Town Basin's restaurants and cafes",
   "Air conditioning & heating",
   "Weekly housekeeping available",
 ];
@@ -176,12 +224,21 @@ export const GALLERY_IMAGES = {
     { url: "/images/gallery/guardianage/marina-security.jpg", title: "Marina Security" },
     { url: "/images/gallery/guardianage/yacht-care.jpg", title: "Yacht Care" },
     { url: "/images/gallery/guardianage/storm-prep.jpg", title: "Storm Prep" },
+    { url: "/images/gallery/guardianage/battery-monitor.jpg", title: "Battery checks", alt: "Battery monitor showing voltage, charge level and temperature" },
+    { url: "/images/gallery/guardianage/canvas-wear.jpg", title: "Canvas wear", alt: "Torn canvas cover beside a stainless steel boat rail" },
+    { url: "/images/gallery/guardianage/underwater-hull-check.jpg", title: "Underwater checks", alt: "Diver inspecting the underside of a boat near the keel and propeller" },
   ],
   projects: [
     { url: "/images/gallery/projects/refit-work.jpg", title: "Refit Work" },
     { url: "/images/gallery/projects/engine-service.jpg", title: "Engine Service" },
     { url: "/images/gallery/projects/electrical-work.jpg", title: "Electrical Work" },
     { url: "/images/gallery/projects/painting.jpg", title: "Painting" },
+    { url: "/images/gallery/projects/cockpit-table.jpg", title: "Folding cockpit table", alt: "Wooden folding cockpit table with stainless steel hinges" },
+    { url: "/images/gallery/projects/saloon-table-varnish.jpg", title: "Varnished saloon table", alt: "Glossy varnished wooden saloon table on trestles in a workshop" },
+    { url: "/images/gallery/projects/winch-service.jpg", title: "Winch servicing", alt: "Hands cleaning a dismantled winch during servicing" },
+    { url: "/images/gallery/projects/cabin-refit.jpg", title: "Cabin refit", alt: "Yacht cabin interior partway through a refit, with timber and ventilation ducting laid out" },
+    { url: "/images/gallery/projects/timber-cabinet-doors.jpg", title: "Cabinetry", alt: "Set of timber-finish cabinet doors laid out in a workshop" },
+    { url: "/images/gallery/projects/marine-equipment-transport.jpg", title: "Transporting marine equipment", alt: "Life raft and marine equipment loaded into the back of a car" },
   ],
   accommodation: [
     { url: "/images/gallery/accommodation/1Kitchen.jpg", title: "Kitchen/Dining" },
@@ -198,6 +255,8 @@ export const GALLERY_IMAGES = {
     { url: "/images/gallery/marina/norsand.jpg", title: "Norsand Boatyard" },
 	{ url: "/images/gallery/marina/riverside.jpg", title: "Riverside Drive Marina" },
 	{ url: "/images/gallery/marina/harbourside.jpg", title: "Harbourside Boatworks" },
+    { url: "/images/marina/marina-calm-day.jpg", title: "Calm day at the marina", alt: "Yachts reflected in calm water at a marina on a sunny day" },
+    { url: "/images/marina/harbour-pohutukawa.jpg", title: "Yachts beneath a pōhutukawa", alt: "Yachts on the water beneath a flowering pōhutukawa, with forested hills behind" },
   ],
 };
 
