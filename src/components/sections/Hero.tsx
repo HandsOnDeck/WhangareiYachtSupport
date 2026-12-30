@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-const HERO_LOGO = "/images/about/WYSLogo.png";
+const HERO_LOGO = "/images/wys-logo-mark.png";
 
 interface HeroProps {
   title: string;
@@ -19,10 +19,10 @@ export function Hero({ title, subtitle, compact = false }: HeroProps) {
             <Image
               src={HERO_LOGO}
               alt="Whangarei Yacht Support"
-              width={384}
-              height={384}
+              width={600}
+              height={292}
               priority
-              className="h-20 w-auto object-contain md:h-24"
+              className="h-16 w-auto max-w-full object-contain md:h-20"
             />
           </div>
 

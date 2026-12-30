@@ -47,10 +47,10 @@ export const SEO_KEYWORDS = [
 
 export const IMAGES = {
   hero: "/images/marina/townbasin.jpg",
-  marina: "/images/marina/townbasin.jpg",
+  marina: "/images/marina/marina-calm-day.jpg",
   tsg: "/images/about/TSG.jpg",
-  coastal: "/images/marina/coastal.jpg",
+  coastal: "/images/marina/harbour-pohutukawa.jpg",
   accommodation: "/images/accommodation/apartment.jpg",
-  project: "/images/project-management/refit.jpg",
-  guardianage: "/images/guardianage/inspection.jpg",
+  project: "/images/gallery/projects/saloon-table-varnish.jpg",
+  guardianage: "/images/gallery/guardianage/battery-monitor.jpg",
 } as const;

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/sections/Hero";
 import { SectionHeading } from "@/components/sections/SectionHeading";
+import { GalleryGrid } from "@/components/sections/GalleryGrid";
 import { ServiceCard } from "@/components/sections/ServiceCard";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { CTASection } from "@/components/sections/CTASection";
-import { PROJECT_SERVICES } from "@/lib/data";
+import { PROJECT_SERVICES, GALLERY_IMAGES } from "@/lib/data";
 import { generateSEO, serviceSchema } from "@/lib/seo";
 import { IMAGES } from "@/lib/constants";
 
@@ -54,6 +55,27 @@ export default function ProjectManagementPage() {
             {PROJECT_SERVICES.map((service) => (
               <ServiceCard key={service.title} {...service} />
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-gray-50 py-20">
+        <div className="mx-auto max-w-7xl px-4 lg:px-8">
+          <SectionHeading title="Refit and Maintenance Work" subtitle="Examples of maintenance, repairs and refit work" />
+          <div className="mt-12">
+            <GalleryGrid
+              images={GALLERY_IMAGES.projects.filter((image) =>
+                [
+                  "/images/gallery/projects/cockpit-table.jpg",
+                  "/images/gallery/projects/saloon-table-varnish.jpg",
+                  "/images/gallery/projects/winch-service.jpg",
+                  "/images/gallery/projects/cabin-refit.jpg",
+                  "/images/gallery/projects/timber-cabinet-doors.jpg",
+                  "/images/gallery/projects/marine-equipment-transport.jpg",
+                ].includes(image.url)
+              )}
+              columns={3}
+            />
           </div>
         </div>
       </section>

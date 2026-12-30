@@ -21,8 +21,10 @@ export default function TestimonialsPage() {
     name: "Whangarei Yacht Support",
     review: TESTIMONIALS.map((t) => ({
       "@type": "Review",
-      author: { "@type": "Person", name: t.yachtName },
-      reviewRating: { "@type": "Rating", ratingValue: t.rating, bestRating: 5 },
+      author: { "@type": "Person", name: t.name || t.yachtName },
+      ...(t.rating > 0 && {
+        reviewRating: { "@type": "Rating", ratingValue: t.rating, bestRating: 5 },
+      }),
       reviewBody: t.content,
     })),
   };
@@ -47,8 +49,8 @@ export default function TestimonialsPage() {
             subtitle="Don't just take our word for it."
           />
           <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {TESTIMONIALS.map((t) => (
-              <TestimonialCard key={t.yachtName} {...t} />
+            {TESTIMONIALS.map((t, i) => (
+              <TestimonialCard key={i} {...t} />
             ))}
           </div>
         </div>
