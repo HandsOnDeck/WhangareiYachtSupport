@@ -78,14 +78,14 @@ export default function GuardianagePage() {
 
       <section className="pb-20">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
-          <SectionHeading title="A Closer Look at Yacht Care" subtitle="Details we look at when caring for your vessel" />
+          <SectionHeading title="A Closer Look at Yacht Care" subtitle="Some of the details we look at when caring for your vessel" />
           <div className="mt-12">
             <GalleryGrid
               images={GALLERY_IMAGES.guardianage.filter((image) =>
                 [
                   "/images/gallery/guardianage/battery-monitor.jpg",
                   "/images/gallery/guardianage/canvas-wear.jpg",
-                  "/images/gallery/guardianage/underwater-hull-check.jpg",
+                  "/images/gallery/guardianage/no-uninvited-guests.jpg",
                 ].includes(image.url)
               )}
               columns={3}
