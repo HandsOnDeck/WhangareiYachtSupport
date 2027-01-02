@@ -1,17 +1,28 @@
-export const TESTIMONIALS = [
+export interface Testimonial {
+  name?: string;
+  yachtName: string;
+  country: string;
+  rating: number;
+  content: string;
+  reviewUrl?: string;
+}
+
+export const TESTIMONIALS: Testimonial[] = [
   {
     yachtName: "SV Thetis",
     country: "Germany",
     rating: 5,
     content:
       "Very recommendable - our boat is on a jetty in Whangarei for the NZ winter and WYS has been looking after her for the last few months.   Helen checks on everything aboard, gets active when necessary and keeps us informed.   We are also happy with her proactive attitude when high winds or heavy rain are expected.   Her monthly reports are to the point and communication is as easy and prompt as you could wish. We would never have left our boat alone for so long if we didn't know it was in good and reliable hands.   It surely is!",
+    reviewUrl: "https://maps.app.goo.gl/XLkLhTysZFfWiH9t9",
   },
   {
     yachtName: "SV Ohana",
     country: "United States",
     rating: 5,
     content:
-      "....Helen was beyond incredible. I initially talked to her and was impressed. She is a former cruiser and current boat owner so I knew she would understand my issues. Once in the thick of things she was very detail oriented and kept the work on pace. Now keep in mind we had over 70 jobs she was trying to get done on my boat. The only way to stay on pace was with good communication and she was very good at communicating.  We were so happy that we are coming back to NZ next year and will have Helen in charge of our boat again."
+      "....Helen was beyond incredible. I initially talked to her and was impressed. She is a former cruiser and current boat owner so I knew she would understand my issues. Once in the thick of things she was very detail oriented and kept the work on pace. Now keep in mind we had over 70 jobs she was trying to get done on my boat. The only way to stay on pace was with good communication and she was very good at communicating.  We were so happy that we are coming back to NZ next year and will have Helen in charge of our boat again.",
+    reviewUrl: "https://maps.app.goo.gl/CxSMj4QwiKnZnNBJ8",
   },
   {
     yachtName: "SV Ruffian",
@@ -19,6 +30,7 @@ export const TESTIMONIALS = [
     rating: 5,
     content:
       "WYS were instrumental in helping us following our dismasting en-route to NZ from Tonga. We would highly recommend WYS for all your shoreside needs, boat guardianage and project management requirements",
+    reviewUrl: "https://maps.app.goo.gl/vFeqNnLtGoA9fDN47",
   },
   {
     name: "Google review",
@@ -27,6 +39,7 @@ export const TESTIMONIALS = [
     rating: 5,
     content:
       "Helen was the foundation of our successful maintenance stop in Whangarei. Encyclopedic local knowledge and above and beyond helpful and reliable. Engage with confidence!!",
+    reviewUrl: "https://maps.app.goo.gl/VGxjPRDaN3WpncwS6",
   },
   {
     name: "Google review",
@@ -35,6 +48,7 @@ export const TESTIMONIALS = [
     rating: 5,
     content:
       "Helen from Whangarei Yacht support(WYS) has been invaluable this season while we carried out upgrades and repairs to our Oyster 56. She had sourced specialist tradesmen prior to our arrival ensuring they were booked in for our time frame. This helped things flow effortlessly with the right people visiting the boat and completing the work in the right order. She always has a smile on her face and nothing is too much trouble. We would highly recommend her services.",
+    reviewUrl: "https://maps.app.goo.gl/mxzKYjUqK2mMnCxQ8",
   },
   {
     name: "Google review",
@@ -43,6 +57,7 @@ export const TESTIMONIALS = [
     rating: 5,
     content:
       "When we urgently needed rigging parts in Vanuatu, WYS stepped in to facilitate fast shipping from New Zealand. Very happy to recommend.",
+    reviewUrl: "https://maps.app.goo.gl/C4SUt2qLXkXuwsWQ9",
   },
   {
     name: "Google review",
@@ -51,6 +66,7 @@ export const TESTIMONIALS = [
     rating: 5,
     content:
       "Helen was incredibly helpful when we left our boat in Whangarei during our off-season. She has a wealth of local knowledge and endless connections and assisted with guardianage and storage of boat parts.",
+    reviewUrl: "https://maps.app.goo.gl/L9QuKyC7ktkMrxoN6",
   },
   {
     name: "Google review",
@@ -59,6 +75,7 @@ export const TESTIMONIALS = [
     rating: 5,
     content:
       "Knowledgeable, competent, enthusiastic. So reassuring to find that in someone you can trust.",
+    reviewUrl: "https://maps.app.goo.gl/PF28ysCJ5mdDc3Vz7",
   },
   {
     name: "Yacht owner, Whangārei",

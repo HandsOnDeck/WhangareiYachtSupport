@@ -1,12 +1,7 @@
-import { Star } from "lucide-react";
+import { ExternalLink, Star } from "lucide-react";
+import type { Testimonial } from "@/lib/data";
 
-interface TestimonialCardProps {
-  name?: string;
-  yachtName: string;
-  country: string;
-  rating: number;
-  content: string;
-}
+type TestimonialCardProps = Testimonial;
 
 export function TestimonialCard({
   name,
@@ -14,6 +9,7 @@ export function TestimonialCard({
   country,
   rating,
   content,
+  reviewUrl,
 }: TestimonialCardProps) {
   return (
     <div className="rounded-xl border border-gray-100 bg-white p-8 shadow-sm">
@@ -33,6 +29,20 @@ export function TestimonialCard({
         )}
         {country && <p className="text-sm text-gray-500">{country}</p>}
       </div>
+      {reviewUrl && (
+        <div className="pt-3">
+          <a
+            href={reviewUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-sm text-sm font-medium text-navy underline underline-offset-4 hover:text-navy-light focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy"
+          >
+            Read on Google
+            <ExternalLink className="h-4 w-4" aria-hidden="true" />
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+        </div>
+      )}
     </div>
   );
 }
